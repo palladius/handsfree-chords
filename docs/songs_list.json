@@ -90,38 +90,6 @@
     }
   },
   {
-    "filename": "i-dont-like-mondays.md",
-    "title": "I Don't Like Mondays",
-    "artist": "The Boomtown Rats",
-    "key": "C",
-    "bpm": 96,
-    "time_signature": "4/4",
-    "cover": "",
-    "artist_image": "",
-    "audio": "",
-    "summary": {
-      "strofa": [
-        "C",
-        "Em",
-        "F",
-        "G"
-      ],
-      "ritornello": [
-        "F",
-        "G",
-        "C",
-        "Fm"
-      ],
-      "bridge": [
-        "Am",
-        "Em",
-        "F",
-        "C",
-        "G"
-      ]
-    }
-  },
-  {
     "filename": "joana.md",
     "title": "Joana (Du geile Sau)",
     "artist": "Peter Wackel",

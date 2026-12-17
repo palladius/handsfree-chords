@@ -1058,6 +1058,166 @@
       color: #051610;
       border-color: var(--accent);
     }
+  
+    /* --- SECTION NAVIGATION & TELEPORT SYSTEM --- */
+    .section-nav-strip {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      overflow-x: auto;
+      padding: 7px 4px 10px 4px;
+      margin: 4px 0 12px 0;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      position: sticky;
+      top: 0;
+      background: rgba(18, 18, 28, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 85;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .section-nav-strip::-webkit-scrollbar {
+      display: none;
+    }
+    .section-pill {
+      background: #232338;
+      color: #94a3b8;
+      border: 1px solid #3c3c58;
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.80rem;
+      font-weight: 700;
+      white-space: nowrap;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: all 0.16s ease;
+      flex-shrink: 0;
+    }
+    .section-pill:hover {
+      background: #32324c;
+      color: #fff;
+    }
+    .section-pill:active {
+      transform: scale(0.93);
+    }
+    .section-pill.active {
+      background: rgba(255, 209, 102, 0.22);
+      border-color: var(--chord);
+      color: var(--chord);
+      box-shadow: 0 0 10px rgba(255, 209, 102, 0.35);
+    }
+
+    .section-title.clickable-section {
+      cursor: pointer;
+      touch-action: manipulation;
+      user-select: none;
+      transition: background 0.15s ease, transform 0.15s ease;
+      border-radius: 8px;
+      padding: 4px 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .section-title.clickable-section:hover {
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .section-title.clickable-section:active {
+      transform: scale(0.97);
+      background: rgba(255, 209, 102, 0.2);
+    }
+    .sec-teleport-icon {
+      font-size: 0.85em;
+      opacity: 0.7;
+    }
+
+    button.btn-chic {
+      font-size: 0.92rem;
+      padding: 0 8px;
+      background: #25253c;
+      border-color: #424260;
+      color: #f1f5f9;
+    }
+    button.btn-chic:active {
+      background: rgba(255, 209, 102, 0.25);
+      border-color: var(--chord);
+      color: var(--chord);
+    }
+
+    @keyframes sectionFlash {
+      0% { background: rgba(255, 209, 102, 0.45); transform: scale(1.02); }
+      50% { background: rgba(255, 209, 102, 0.2); }
+      100% { background: transparent; transform: scale(1); }
+    }
+    .section-highlight-flash {
+      animation: sectionFlash 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+      border-radius: 8px;
+    }
+
+    /* Floating Mobile Fast Jumper (▲ / ▼) */
+    .mobile-section-float {
+      display: none;
+    }
+    @media (orientation: portrait), (max-width: 700px) {
+      body.has-song:not(.catalog-open-portrait) .mobile-section-float {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        right: 12px;
+        bottom: calc(var(--footer-h) + 16px);
+        z-index: 110;
+        gap: 6px;
+        background: rgba(22, 22, 34, 0.88);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 999px;
+        padding: 5px;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.65);
+      }
+      .btn-float-nav {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1px solid #3e3e5c;
+        background: #27273e;
+        color: #f8fafc;
+        font-size: 1.1rem;
+        font-weight: 800;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        touch-action: manipulation;
+        transition: all 0.15s ease;
+      }
+      .btn-float-nav:active {
+        transform: scale(0.9);
+        background: var(--accent);
+        color: #051b14;
+      }
+      .btn-float-menu {
+        font-size: 0.85rem;
+        color: var(--chord);
+        background: #1e1e30;
+        border-color: rgba(255, 209, 102, 0.4);
+      }
+      #transportControls {
+        gap: 3px;
+      }
+      button.btn-jump {
+        padding: 0 5px;
+        height: 34px;
+        font-size: 0.76rem;
+      }
+      button.btn-chic {
+        font-size: 0.85rem;
+        padding: 0 6px;
+      }
+      button.btn-primary {
+        min-width: 36px;
+        height: 34px;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1078,9 +1238,11 @@
 
     <!-- CENTER: Transport Controls (Only visible AFTER choosing a song!) -->
     <div id="transportControls" class="header-center">
+      <button class="btn btn-jump btn-chic" onclick="jumpSection(-1)" title="Strofa/Sezione precedente (⏮️) [chic]">⏮️</button>
       <button class="btn btn-jump" onclick="jumpSeconds(-20)" title="Salta indietro 20 secondi">-20s</button>
       <button id="playBtn" class="btn btn-primary" onclick="togglePlay()" title="Play / Pausa (Spazio)">▶️</button>
       <button class="btn btn-jump" onclick="jumpSeconds(20)" title="Salta avanti 20 secondi">+20s</button>
+      <button class="btn btn-jump btn-chic" onclick="jumpSection(1)" title="Strofa/Sezione successiva (⏭️) [chic]">⏭️</button>
     </div>
 
     <!-- DX: Tempo Stepper "- 120 +" + Metronome Toggle Icon + Clean Options Button -->
@@ -1219,6 +1381,19 @@
       </div>
     </section>
   </main>
+
+  <!-- FLOATING MOBILE SECTION TELEPORTER (Muoviti su / Muoviti giù) -->
+  <div id="mobileSectionFloat" class="mobile-section-float" aria-label="Navigazione rapida sezioni">
+    <button class="btn-float-nav" onclick="jumpSection(-1)" title="Strofa precedente (Su)" aria-label="Strofa precedente">
+      ▲
+    </button>
+    <button class="btn-float-nav btn-float-menu" onclick="scrollSectionStrip()" title="Sezioni" aria-label="Sezioni">
+      ⚡
+    </button>
+    <button class="btn-float-nav" onclick="jumpSection(1)" title="Strofa successiva (Giù)" aria-label="Strofa successiva">
+      ▼
+    </button>
+  </div>
 
   <!-- TRANSPARENT HEAD GESTURE HUD OVERLAY (2 Arrows SX / 2 Arrows DX, 2s Fade-Out) -->
   <div id="head-gesture-hud" aria-live="polite">
@@ -2033,10 +2208,109 @@
       return 180;
     }
 
+    
+    let sectionAnchors = [];
+
+    function jumpToSectionIndex(lineIdx) {
+      if (!sectionAnchors || sectionAnchors.length === 0) return;
+      const targetSec = sectionAnchors.find(s => s.idx === lineIdx);
+      if (!targetSec) return;
+
+      if (navigator.vibrate) {
+        try { navigator.vibrate(15); } catch (_) {}
+      }
+
+      jumpToSecond(targetSec.seconds);
+
+      const el = document.getElementById(`line-${lineIdx}`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        el.classList.add('section-highlight-flash');
+        setTimeout(() => el.classList.remove('section-highlight-flash'), 1000);
+      }
+
+      updateActiveSectionPill(lineIdx);
+    }
+
+    function jumpSection(direction) {
+      if (!sectionAnchors || sectionAnchors.length === 0) return;
+
+      let currentSecIdx = 0;
+      for (let i = 0; i < sectionAnchors.length; i++) {
+        if (currentTime >= sectionAnchors[i].seconds - 0.5) {
+          currentSecIdx = i;
+        } else {
+          break;
+        }
+      }
+
+      let targetSecIdx = currentSecIdx + direction;
+      if (direction < 0 && (currentTime - sectionAnchors[currentSecIdx].seconds) > 3.0) {
+        targetSecIdx = currentSecIdx;
+      }
+
+      targetSecIdx = Math.max(0, Math.min(sectionAnchors.length - 1, targetSecIdx));
+      jumpToSectionIndex(sectionAnchors[targetSecIdx].idx);
+    }
+
+    function updateActiveSectionPill(lineIdx) {
+      document.querySelectorAll('.section-pill').forEach(pill => pill.classList.remove('active'));
+      const activePill = document.getElementById(`sec-pill-${lineIdx}`);
+      if (activePill) {
+        activePill.classList.add('active');
+        activePill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      }
+    }
+
+    function scrollSectionStrip() {
+      const strip = document.getElementById('sectionNavStrip');
+      if (strip) {
+        strip.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
     function renderSong(data) {
       const view = document.getElementById('lyrics-view');
       timeAnchors = [];
+      sectionAnchors = [];
       let html = '';
+
+      // Extract section anchors for instant teleport navigation
+      data.lines.forEach((item, idx) => {
+        if (item.type === 'section') {
+          let secSec = item.seconds;
+          if (secSec === null || secSec === undefined) {
+            for (let j = idx + 1; j < data.lines.length; j++) {
+              if (data.lines[j].seconds !== null && data.lines[j].seconds !== undefined) {
+                secSec = data.lines[j].seconds;
+                break;
+              }
+            }
+            if (secSec === null || secSec === undefined) secSec = 0;
+          }
+          let cleanChip = item.content
+            .replace(/\*\((.*?)\)\*/g, '')
+            .replace(/\*(.*?)\*/g, '')
+            .trim();
+          sectionAnchors.push({ idx, title: cleanChip, seconds: secSec });
+        }
+      });
+
+      let sectionStripHtml = '';
+      if (sectionAnchors.length > 0) {
+        sectionStripHtml = `
+          <nav class="section-nav-strip" id="sectionNavStrip" aria-label="Sezioni del brano">
+            ${sectionAnchors.map((sec, i) => `
+              <button class="section-pill ${i === 0 ? 'active' : ''}" 
+                      id="sec-pill-${sec.idx}" 
+                      onclick="jumpToSectionIndex(${sec.idx})"
+                      title="Teletrasportati a ${escapeHtml(sec.title)}">
+                ${escapeHtml(sec.title)}
+              </button>
+            `).join('')}
+          </nav>
+        `;
+      }
 
       const songCover = data.meta.cover || data.meta.artist_image || '';
       const watermarkHtml = songCover
@@ -2056,6 +2330,7 @@
             </button>
           </div>
           ${data.tips ? `<div class="song-inline-tip">${formatTipText(data.tips)}</div>` : ''}
+          ${sectionStripHtml}
       `;
 
       // Update Audio element source & default low volume (20%)
@@ -2076,7 +2351,14 @@
             .replace(/\*(.*?)\*/g, '<span class="section-desc">($1)</span>');
           const secClass = isFirstSection ? 'section-title first-section' : 'section-title';
           isFirstSection = false;
-          html += `<div class="${secClass}" id="line-${idx}">${cleanTitle}</div>`;
+          html += `
+            <div class="${secClass} clickable-section" 
+                 id="line-${idx}" 
+                 onclick="jumpToSectionIndex(${idx})" 
+                 title="Tocca per teletrasportarti a questa sezione">
+              <span class="sec-teleport-icon">⚡</span> ${cleanTitle}
+            </div>
+          `;
         } else if (item.type === 'lyric') {
           let timeTag = '';
           if (item.seconds !== null) {
@@ -2285,6 +2567,19 @@
           window.scrollTo({ top: Math.max(0, targetY), behavior: 'smooth' });
         }
       }
+
+      // Sync active section pill
+      if (sectionAnchors && sectionAnchors.length > 0) {
+        let activeSec = sectionAnchors[0];
+        for (let i = 0; i < sectionAnchors.length; i++) {
+          if (currentTime >= sectionAnchors[i].seconds - 0.5) {
+            activeSec = sectionAnchors[i];
+          } else {
+            break;
+          }
+        }
+        updateActiveSectionPill(activeSec.idx);
+      }
     }
 
     // --- Face Tracking / MediaPipe Camera Setup ---
@@ -2425,6 +2720,10 @@
         changeTranspose(1);
       } else if (e.key === '-' || e.key === '_') {
         changeTranspose(-1);
+      } else if (e.code === 'BracketRight' || e.code === 'PageDown' || e.code === 'KeyN') {
+        jumpSection(1);
+      } else if (e.code === 'BracketLeft' || e.code === 'PageUp' || e.code === 'KeyP') {
+        jumpSection(-1);
       }
     });
 
