@@ -11,27 +11,31 @@
       "base_chord": "B",
       "time_signature": "4/4",
       "bpm": 65,
+      "duration_seconds": "575",
       "cover": "images/songs/firth-of-fifth.jpg",
       "artist_image": "images/artists/genesis.jpg",
       "audio": "audio/firth-of-fifth.mp3"
     },
-    "tips": "Il capolavoro assoluto di Tony Banks. L'intro classica arpeggiata è leggendaria. Sulla strofa (\"The path is clear\"), la mano sinistra scende sul basso (`[B]` $\\to$ `[B7/A]` $\\to$ `[E/G#]` $\\to$ `[B/F#]`). Voicing aperti ed eleganti.",
+    "tips": "Il capolavoro assoluto di Tony Banks. L'intro classica arpeggiata è una pietra miliare del rock progressivo (misure miste 13/16, 15/16 e 2/4). Sulla prima parte della strofa (\"The path is clear\"), la mano sinistra scende a gradini sul basso (`[B]` $\\to$ `[B7/A]` $\\to$ `[E/G#]` $\\to$ `[B/F#]`). Sulla seconda frase (\"And so with gods and men\") si modula sul `[E]`, per poi scendere con il basso in Re su `[Bm/D]` e `[Cmaj7/D]`, risalendo verso `[G]`, `[E/G#]` e la tensione diminuita di `[A#dim]` prima di risolvere. Nella sezione strumentale (flauto e assolo monumentale di Steve Hackett) il pianoforte sostiene con sontuosi arpeggi in Mi Minore (`[Em]`, `[C]`, `[Am]`, `[B7]`).",
     "summary": {
       "strofa": [
         "B",
         "B7/A",
         "E/G#",
         "B/F#",
+        "Em/G",
+        "F#m7",
+        "Bsus4",
+        "B7",
         "E",
-        "C#m",
-        "F#"
-      ],
-      "ritornello": [
-        "G#m",
-        "D#m",
-        "E",
-        "B",
-        "C#m",
+        "F#m7/E",
+        "Bm/D",
+        "Cmaj7/D",
+        "G",
+        "A#dim",
+        "Asus4",
+        "D",
+        "C#m7",
         "F#"
       ]
     },
@@ -44,14 +48,38 @@
       },
       {
         "type": "section",
-        "content": "🎹 INTRO *(Tema classico di pianoforte)*",
+        "content": "🎹 INTRO *(Tema classico arpeggiato di pianoforte solo)*",
         "seconds": null
       },
       {
         "type": "lyric",
-        "raw": "`| [B] | [F#] | [E] | [B] | [G#m] | [D#m] | [E] [F#] | [B] |`",
-        "rendered": "`| <span class=\"chord\">B</span> | <span class=\"chord\">F#</span> | <span class=\"chord\">E</span> | <span class=\"chord\">B</span> | <span class=\"chord\">G#m</span> | <span class=\"chord\">D#m</span> | <span class=\"chord\">E</span> <span class=\"chord\">F#</span> | <span class=\"chord\">B</span> |`",
+        "raw": "`| [B] | [F#] | [E] | [B] |`",
+        "rendered": "`| <span class=\"chord\">B</span> | <span class=\"chord\">F#</span> | <span class=\"chord\">E</span> | <span class=\"chord\">B</span> |`",
         "seconds": 12.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [G#m] | [D#m] | [E] [F#] | [B] |`",
+        "rendered": "`| <span class=\"chord\">G#m</span> | <span class=\"chord\">D#m</span> | <span class=\"chord\">E</span> <span class=\"chord\">F#</span> | <span class=\"chord\">B</span> |`",
+        "seconds": 18.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [B] | [F#] | [E] | [B] |`",
+        "rendered": "`| <span class=\"chord\">B</span> | <span class=\"chord\">F#</span> | <span class=\"chord\">E</span> | <span class=\"chord\">B</span> |`",
+        "seconds": 24.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [G#m] | [D#m] | [E] [F#] | [B] |`",
+        "rendered": "`| <span class=\"chord\">G#m</span> | <span class=\"chord\">D#m</span> | <span class=\"chord\">E</span> <span class=\"chord\">F#</span> | <span class=\"chord\">B</span> |`",
+        "seconds": 30.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [B] | [B7/A] | [E/G#] | [B/F#] |`",
+        "rendered": "`| <span class=\"chord\">B</span> | <span class=\"chord\">B7/A</span> | <span class=\"chord\">E/G#</span> | <span class=\"chord\">B/F#</span> |`",
+        "seconds": 36.0
       },
       {
         "type": "section",
@@ -62,25 +90,31 @@
         "type": "lyric",
         "raw": "[B]The path is clear, [B7/A]though no eyes can see",
         "rendered": "<span class=\"chord\">B</span>The path is clear, <span class=\"chord\">B7/A</span>though no eyes can see",
-        "seconds": 18.0
+        "seconds": 42.0
       },
       {
         "type": "lyric",
-        "raw": "[E/G#]The course laid down [B/F#]long before",
-        "rendered": "<span class=\"chord\">E/G#</span>The course laid down <span class=\"chord\">B/F#</span>long before",
-        "seconds": 24.0
+        "raw": "[E/G#]The course laid down [B/F#]long before [Em/G] [F#m7] [Bsus4] [B7]",
+        "rendered": "<span class=\"chord\">E/G#</span>The course laid down <span class=\"chord\">B/F#</span>long before <span class=\"chord\">Em/G</span> <span class=\"chord\">F#m7</span> <span class=\"chord\">Bsus4</span> <span class=\"chord\">B7</span>",
+        "seconds": 48.0
       },
       {
         "type": "lyric",
-        "raw": "And [B]so with gods and men, the [E]sheep remain inside their pen",
-        "rendered": "And <span class=\"chord\">B</span>so with gods and men, the <span class=\"chord\">E</span>sheep remain inside their pen",
-        "seconds": 30.0
+        "raw": "[E]And so with gods and [F#m7/E]men",
+        "rendered": "<span class=\"chord\">E</span>And so with gods and <span class=\"chord\">F#m7/E</span>men",
+        "seconds": 54.0
       },
       {
         "type": "lyric",
-        "raw": "Though [C#m]many times they've seen [F#]the way to leave",
-        "rendered": "Though <span class=\"chord\">C#m</span>many times they've seen <span class=\"chord\">F#</span>the way to leave",
-        "seconds": 36.0
+        "raw": "The [Bm/D]sheep remain inside their [Cmaj7/D]pen",
+        "rendered": "The <span class=\"chord\">Bm/D</span>sheep remain inside their <span class=\"chord\">Cmaj7/D</span>pen",
+        "seconds": 60.0
+      },
+      {
+        "type": "lyric",
+        "raw": "Though [G]many times they've seen [E/G#]the way to [A#dim]leave [B]",
+        "rendered": "Though <span class=\"chord\">G</span>many times they've seen <span class=\"chord\">E/G#</span>the way to <span class=\"chord\">A#dim</span>leave <span class=\"chord\">B</span>",
+        "seconds": 66.0
       },
       {
         "type": "section",
@@ -89,79 +123,173 @@
       },
       {
         "type": "lyric",
-        "raw": "[B]He rides the sky [B7/A]on silver sea",
-        "rendered": "<span class=\"chord\">B</span>He rides the sky <span class=\"chord\">B7/A</span>on silver sea",
-        "seconds": 42.0
-      },
-      {
-        "type": "lyric",
-        "raw": "[E/G#]Unheard of sounds [B/F#]in harmony",
-        "rendered": "<span class=\"chord\">E/G#</span>Unheard of sounds <span class=\"chord\">B/F#</span>in harmony",
-        "seconds": 48.0
-      },
-      {
-        "type": "lyric",
-        "raw": "Now [B]as the river seems to [E]sleep beneath the trees",
-        "rendered": "Now <span class=\"chord\">B</span>as the river seems to <span class=\"chord\">E</span>sleep beneath the trees",
-        "seconds": 54.0
-      },
-      {
-        "type": "lyric",
-        "raw": "The [C#m]water's surface ripples [F#]in the breeze",
-        "rendered": "The <span class=\"chord\">C#m</span>water's surface ripples <span class=\"chord\">F#</span>in the breeze",
-        "seconds": 60.0
-      },
-      {
-        "type": "section",
-        "content": "🌊 PRE-CHORUS / CADENZA",
-        "seconds": null
-      },
-      {
-        "type": "lyric",
-        "raw": "[G#m]The pool is stirring now, [D#m]the water's deep",
-        "rendered": "<span class=\"chord\">G#m</span>The pool is stirring now, <span class=\"chord\">D#m</span>the water's deep",
-        "seconds": 66.0
-      },
-      {
-        "type": "lyric",
-        "raw": "[E]The tree of life [B]unfolds its leaf",
-        "rendered": "<span class=\"chord\">E</span>The tree of life <span class=\"chord\">B</span>unfolds its leaf",
+        "raw": "[B]He rides majestic [B7/A]past homes of men",
+        "rendered": "<span class=\"chord\">B</span>He rides majestic <span class=\"chord\">B7/A</span>past homes of men",
         "seconds": 72.0
       },
       {
         "type": "lyric",
-        "raw": "[C#m]A silver sail appears [F#]across the lake",
-        "rendered": "<span class=\"chord\">C#m</span>A silver sail appears <span class=\"chord\">F#</span>across the lake",
+        "raw": "[E/G#]Who care not or [B/F#]gaze with joy [Em/G] [F#m7] [Bsus4] [B7]",
+        "rendered": "<span class=\"chord\">E/G#</span>Who care not or <span class=\"chord\">B/F#</span>gaze with joy <span class=\"chord\">Em/G</span> <span class=\"chord\">F#m7</span> <span class=\"chord\">Bsus4</span> <span class=\"chord\">B7</span>",
         "seconds": 78.0
       },
       {
         "type": "lyric",
-        "raw": "[B]And gently [E]guides us on our [F#]way",
-        "rendered": "<span class=\"chord\">B</span>And gently <span class=\"chord\">E</span>guides us on our <span class=\"chord\">F#</span>way",
+        "raw": "To [E]see reflected there the [F#m7/E]trees, the sky, the lily fair",
+        "rendered": "To <span class=\"chord\">E</span>see reflected there the <span class=\"chord\">F#m7/E</span>trees, the sky, the lily fair",
         "seconds": 84.0
       },
       {
+        "type": "lyric",
+        "raw": "The [Bm/D]scene of death is [Cmaj7/D]lying just below",
+        "rendered": "The <span class=\"chord\">Bm/D</span>scene of death is <span class=\"chord\">Cmaj7/D</span>lying just below",
+        "seconds": 90.0
+      },
+      {
+        "type": "lyric",
+        "raw": "Though [G]many times they've seen [E/G#]the way to [A#dim]leave [B]",
+        "rendered": "Though <span class=\"chord\">G</span>many times they've seen <span class=\"chord\">E/G#</span>the way to <span class=\"chord\">A#dim</span>leave <span class=\"chord\">B</span>",
+        "seconds": 96.0
+      },
+      {
         "type": "section",
-        "content": "🎹 INTERLUDIO STRUMENTALE *(Flauto & Piano)*",
+        "content": "🏔️ SEZIONE CENTRALE / THE MOUNTAIN",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "[E]The mountain cuts [A]off the town from [Emaj7]view [A]",
+        "rendered": "<span class=\"chord\">E</span>The mountain cuts <span class=\"chord\">A</span>off the town from <span class=\"chord\">Emaj7</span>view <span class=\"chord\">A</span>",
+        "seconds": 102.0
+      },
+      {
+        "type": "lyric",
+        "raw": "Like a [A#m]cancer growth is re[D#m]moved by [A#7]skill [D#]",
+        "rendered": "Like a <span class=\"chord\">A#m</span>cancer growth is re<span class=\"chord\">D#m</span>moved by <span class=\"chord\">A#7</span>skill <span class=\"chord\">D#</span>",
+        "seconds": 108.0
+      },
+      {
+        "type": "lyric",
+        "raw": "Let it be re[D#/F]vealed [F] [G]",
+        "rendered": "Let it be re<span class=\"chord\">D#/F</span>vealed <span class=\"chord\">F</span> <span class=\"chord\">G</span>",
+        "seconds": 114.0
+      },
+      {
+        "type": "lyric",
+        "raw": "A [Bb/C]waterfall, [Cm/F]his madrigal",
+        "rendered": "A <span class=\"chord\">Bb/C</span>waterfall, <span class=\"chord\">Cm/F</span>his madrigal",
+        "seconds": 120.0
+      },
+      {
+        "type": "lyric",
+        "raw": "An [E6]inland sea, [B]his symphony",
+        "rendered": "An <span class=\"chord\">E6</span>inland sea, <span class=\"chord\">B</span>his symphony",
+        "seconds": 126.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [E6] [B] [C#m7/F#] |`",
+        "rendered": "`| <span class=\"chord\">E6</span> <span class=\"chord\">B</span> <span class=\"chord\">C#m7/F#</span> |`",
+        "seconds": 132.0
+      },
+      {
+        "type": "section",
+        "content": "🌊 STROFA UNDINAL *(Variazione)*",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "[B]Undinal songs [B7/A]urge the sailors on",
+        "rendered": "<span class=\"chord\">B</span>Undinal songs <span class=\"chord\">B7/A</span>urge the sailors on",
+        "seconds": 138.0
+      },
+      {
+        "type": "lyric",
+        "raw": "Till [E/G#]lured by sirens' [B/F#]cry [Em/G] [Asus4] [D] [C#m7] [F#]",
+        "rendered": "Till <span class=\"chord\">E/G#</span>lured by sirens' <span class=\"chord\">B/F#</span>cry <span class=\"chord\">Em/G</span> <span class=\"chord\">Asus4</span> <span class=\"chord\">D</span> <span class=\"chord\">C#m7</span> <span class=\"chord\">F#</span>",
+        "seconds": 144.0
+      },
+      {
+        "type": "section",
+        "content": "🎹 INTERLUDIO STRUMENTALE *(Flauto Peter Gabriel & Synth ARP Tony Banks)*",
         "seconds": null
       },
       {
         "type": "lyric",
         "raw": "`| [Em] | [C] | [Am] | [B7] |`",
         "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B7</span> |`",
-        "seconds": 90.0
+        "seconds": 150.0
       },
       {
         "type": "lyric",
         "raw": "`| [Em] | [C] | [D] | [G] |`",
         "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">D</span> | <span class=\"chord\">G</span> |`",
-        "seconds": 96.0
+        "seconds": 156.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [C] | [Am] | [B7] | [Em] |`",
+        "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B7</span> | <span class=\"chord\">Em</span> |`",
+        "seconds": 162.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [Em] | [C] | [Am] | [B7] |`",
+        "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B7</span> |`",
+        "seconds": 168.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [Em] | [C] | [D] | [G] |`",
+        "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">D</span> | <span class=\"chord\">G</span> |`",
+        "seconds": 174.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [C] | [Am] | [B7] | [Em] |`",
+        "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B7</span> | <span class=\"chord\">Em</span> |`",
+        "seconds": 180.0
+      },
+      {
+        "type": "section",
+        "content": "🎸 ASSOLO CHITARRA STEVE HACKETT *(Arpeggi di pianoforte & stacchi 13/16)*",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [Em] | [C] | [Am] | [B7] |`",
+        "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B7</span> |`",
+        "seconds": 186.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [Em] | [C] | [D] | [G] |`",
+        "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">D</span> | <span class=\"chord\">G</span> |`",
+        "seconds": 192.0
       },
       {
         "type": "lyric",
         "raw": "`| [C] | [Am] | [B] | [Em] |`",
         "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B</span> | <span class=\"chord\">Em</span> |`",
-        "seconds": 102.0
+        "seconds": 198.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [Em] | [C] | [Am] | [B7] |`",
+        "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B7</span> |`",
+        "seconds": 204.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [Em] | [C] | [D] | [G] |`",
+        "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">D</span> | <span class=\"chord\">G</span> |`",
+        "seconds": 210.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [C] | [Am] | [B7] | [Em] |`",
+        "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B7</span> | <span class=\"chord\">Em</span> |`",
+        "seconds": 216.0
       },
       {
         "type": "section",
@@ -170,67 +298,68 @@
       },
       {
         "type": "lyric",
-        "raw": "[B]The mountain peaks [B7/A]rise above the clouds",
-        "rendered": "<span class=\"chord\">B</span>The mountain peaks <span class=\"chord\">B7/A</span>rise above the clouds",
-        "seconds": 108.0
+        "raw": "[B]Now as the river [B7/A]dissolves in sea",
+        "rendered": "<span class=\"chord\">B</span>Now as the river <span class=\"chord\">B7/A</span>dissolves in sea",
+        "seconds": 222.0
       },
       {
         "type": "lyric",
-        "raw": "[E/G#]The mist begins to [B/F#]fade away",
-        "rendered": "<span class=\"chord\">E/G#</span>The mist begins to <span class=\"chord\">B/F#</span>fade away",
-        "seconds": 114.0
+        "raw": "So [E/G#]Neptune has claimed an[B/F#]other soul [Em/G] [F#m7] [Bsus4] [B7]",
+        "rendered": "So <span class=\"chord\">E/G#</span>Neptune has claimed an<span class=\"chord\">B/F#</span>other soul <span class=\"chord\">Em/G</span> <span class=\"chord\">F#m7</span> <span class=\"chord\">Bsus4</span> <span class=\"chord\">B7</span>",
+        "seconds": 228.0
       },
       {
         "type": "lyric",
-        "raw": "And [B]now the river flows into [E]the sea so deep",
-        "rendered": "And <span class=\"chord\">B</span>now the river flows into <span class=\"chord\">E</span>the sea so deep",
-        "seconds": 120.0
+        "raw": "[E]And so with gods and [F#m7/E]men",
+        "rendered": "<span class=\"chord\">E</span>And so with gods and <span class=\"chord\">F#m7/E</span>men",
+        "seconds": 234.0
       },
       {
         "type": "lyric",
-        "raw": "Where [C#m]all the ancient dreams [F#]are laid to sleep",
-        "rendered": "Where <span class=\"chord\">C#m</span>all the ancient dreams <span class=\"chord\">F#</span>are laid to sleep",
-        "seconds": 126.0
+        "raw": "The [Bm/D]sheep remain inside their [Cmaj7/D]pen",
+        "rendered": "The <span class=\"chord\">Bm/D</span>sheep remain inside their <span class=\"chord\">Cmaj7/D</span>pen",
+        "seconds": 240.0
+      },
+      {
+        "type": "lyric",
+        "raw": "Until [G]the Shepherd leads [E/G#]his flock [A#dim]away [B]",
+        "rendered": "Until <span class=\"chord\">G</span>the Shepherd leads <span class=\"chord\">E/G#</span>his flock <span class=\"chord\">A#dim</span>away <span class=\"chord\">B</span>",
+        "seconds": 246.0
       },
       {
         "type": "section",
-        "content": "🎸 SOLO SEZIONE *(Grande tema di chitarra Steve Hackett / Sintetizzatori)*",
+        "content": "🔁 CODA & OUTRO *(Ripresa tema di pianoforte solo)*",
         "seconds": null
       },
       {
         "type": "lyric",
-        "raw": "`| [Em] | [C] | [Am] | [B7] |`",
-        "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B7</span> |`",
-        "seconds": 132.0
+        "raw": "[B]The sands of time were e[B7/A]roded by",
+        "rendered": "<span class=\"chord\">B</span>The sands of time were e<span class=\"chord\">B7/A</span>roded by",
+        "seconds": 252.0
       },
       {
         "type": "lyric",
-        "raw": "`| [Em] | [C] | [D] | [G] |`",
-        "rendered": "`| <span class=\"chord\">Em</span> | <span class=\"chord\">C</span> | <span class=\"chord\">D</span> | <span class=\"chord\">G</span> |`",
-        "seconds": 138.0
+        "raw": "The [E/G#]river of constant [B/F#]change",
+        "rendered": "The <span class=\"chord\">E/G#</span>river of constant <span class=\"chord\">B/F#</span>change",
+        "seconds": 258.0
       },
       {
         "type": "lyric",
-        "raw": "`| [C] | [Am] | [B7] | [Em] |`",
-        "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Am</span> | <span class=\"chord\">B7</span> | <span class=\"chord\">Em</span> |`",
-        "seconds": 144.0
-      },
-      {
-        "type": "section",
-        "content": "🔁 OUTRO *(Ripresa lenta tema di pianoforte)*",
-        "seconds": null
+        "raw": "`| [E] [F#] | [B] |`",
+        "rendered": "`| <span class=\"chord\">E</span> <span class=\"chord\">F#</span> | <span class=\"chord\">B</span> |`",
+        "seconds": 264.0
       },
       {
         "type": "lyric",
-        "raw": "`| [B] | [B7/A] | [E/G#] | [B/F#] |`",
-        "rendered": "`| <span class=\"chord\">B</span> | <span class=\"chord\">B7/A</span> | <span class=\"chord\">E/G#</span> | <span class=\"chord\">B/F#</span> |`",
-        "seconds": 150.0
+        "raw": "`| [B] | [F#] | [E] | [B] |`",
+        "rendered": "`| <span class=\"chord\">B</span> | <span class=\"chord\">F#</span> | <span class=\"chord\">E</span> | <span class=\"chord\">B</span> |`",
+        "seconds": 270.0
       },
       {
         "type": "lyric",
-        "raw": "`| [E] | [F#] | [B] |` 🛑",
-        "rendered": "`| <span class=\"chord\">E</span> | <span class=\"chord\">F#</span> | <span class=\"chord\">B</span> |` 🛑",
-        "seconds": 156.0
+        "raw": "`| [G#m] | [D#m] | [E] [F#] | [B] |` 🛑\\n",
+        "rendered": "`| <span class=\"chord\">G#m</span> | <span class=\"chord\">D#m</span> | <span class=\"chord\">E</span> <span class=\"chord\">F#</span> | <span class=\"chord\">B</span> |` 🛑\\n",
+        "seconds": 276.0
       }
     ]
   },
@@ -876,6 +1005,360 @@
         "type": "lyric",
         "raw": "*(Vamp a sfumare con tema di synth/piano)* 🛑",
         "rendered": "*(Vamp a sfumare con tema di synth/piano)* 🛑",
+        "seconds": 270.0
+      }
+    ]
+  },
+  "i-dont-like-mondays.md": {
+    "filename": "i-dont-like-mondays.md",
+    "meta": {
+      "bpm": 96,
+      "time_signature": "4/4",
+      "original_key": "C",
+      "title": "I Don't Like Mondays",
+      "artist": "The Boomtown Rats"
+    },
+    "tips": "Il brano è retto al 100% dal pianoforte grandioso di Johnnie Fingers. Mano destra con arpeggi scorrevoli e staccati ritmici; mano sinistra con ottave e discese cromatiche di basso. Fondamentale il passaggio dal `[F]` al `[Fm]` per dare quel tipico colore drammatico/vaudeville prima della risoluzione su `[C]`.",
+    "summary": {
+      "strofa": [
+        "C",
+        "Em",
+        "F",
+        "G"
+      ],
+      "ritornello": [
+        "F",
+        "G",
+        "C",
+        "Fm"
+      ],
+      "bridge": [
+        "Am",
+        "Em",
+        "F",
+        "C",
+        "G"
+      ]
+    },
+    "lines": [
+      {
+        "type": "lyric",
+        "raw": "# 🎵 I Don't Like Mondays — The Boomtown Rats",
+        "rendered": "# 🎵 I Don't Like Mondays — The Boomtown Rats",
+        "seconds": 6.0
+      },
+      {
+        "type": "section",
+        "content": "🎹 INTRO (Riff di Pianoforte)",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [C] | [Em] | [F] | [G] |`",
+        "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Em</span> | <span class=\"chord\">F</span> | <span class=\"chord\">G</span> |`",
+        "seconds": 12.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [C] | [Em] | [F] | [G] |`",
+        "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Em</span> | <span class=\"chord\">F</span> | <span class=\"chord\">G</span> |`",
+        "seconds": 18.0
+      },
+      {
+        "type": "lyric",
+        "raw": "*(Dettaglio mano destra: arpeggio rollato su Do, discesa al Mi minore, apertura su Fa maggiore e stacco secco ritmico su Sol)*",
+        "rendered": "*(Dettaglio mano destra: arpeggio rollato su Do, discesa al Mi minore, apertura su Fa maggiore e stacco secco ritmico su Sol)*",
+        "seconds": 24.0
+      },
+      {
+        "type": "section",
+        "content": "🎤 STROFA 1",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "The [C]silicon chip inside her head had [Em]switched to overload",
+        "rendered": "The <span class=\"chord\">C</span>silicon chip inside her head had <span class=\"chord\">Em</span>switched to overload",
+        "seconds": 30.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And [F]nobody's gonna go to school today, she's [G]gonna make them stay at home",
+        "rendered": "And <span class=\"chord\">F</span>nobody's gonna go to school today, she's <span class=\"chord\">G</span>gonna make them stay at home",
+        "seconds": 36.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And [C]daddy doesn't understand it, he always [Em]said she was good as gold",
+        "rendered": "And <span class=\"chord\">C</span>daddy doesn't understand it, he always <span class=\"chord\">Em</span>said she was good as gold",
+        "seconds": 42.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And he can [F]see no reasons, 'cause there are no reasons",
+        "rendered": "And he can <span class=\"chord\">F</span>see no reasons, 'cause there are no reasons",
+        "seconds": 48.0
+      },
+      {
+        "type": "lyric",
+        "raw": "What reasons do you need to be [G]shown?",
+        "rendered": "What reasons do you need to be <span class=\"chord\">G</span>shown?",
+        "seconds": 54.0
+      },
+      {
+        "type": "section",
+        "content": "💥 RITORNELLO (Tell Me Why)",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "(Tell me [F]why) I don't like [G]Mondays",
+        "rendered": "(Tell me <span class=\"chord\">F</span>why) I don't like <span class=\"chord\">G</span>Mondays",
+        "seconds": 60.0
+      },
+      {
+        "type": "lyric",
+        "raw": "(Tell me [F]why) I don't like [G]Mondays",
+        "rendered": "(Tell me <span class=\"chord\">F</span>why) I don't like <span class=\"chord\">G</span>Mondays",
+        "seconds": 66.0
+      },
+      {
+        "type": "lyric",
+        "raw": "(Tell me [F]why) I don't like [G]Mondays",
+        "rendered": "(Tell me <span class=\"chord\">F</span>why) I don't like <span class=\"chord\">G</span>Mondays",
+        "seconds": 72.0
+      },
+      {
+        "type": "lyric",
+        "raw": "I wanna [F]shoo-oo-oo-[G]oo-oo-oot the whole day [C]down!",
+        "rendered": "I wanna <span class=\"chord\">F</span>shoo-oo-oo-<span class=\"chord\">G</span>oo-oo-oot the whole day <span class=\"chord\">C</span>down!",
+        "seconds": 78.0
+      },
+      {
+        "type": "section",
+        "content": "🎹 INTERLUDIO",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [C] | [Em] | [F] | [G] |`",
+        "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Em</span> | <span class=\"chord\">F</span> | <span class=\"chord\">G</span> |`",
+        "seconds": 84.0
+      },
+      {
+        "type": "section",
+        "content": "🎤 STROFA 2",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "The [C]telex machine kept typing and it [Em]waited to the world",
+        "rendered": "The <span class=\"chord\">C</span>telex machine kept typing and it <span class=\"chord\">Em</span>waited to the world",
+        "seconds": 90.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And [F]listening in was mother, while her [G]silicon daughter curled",
+        "rendered": "And <span class=\"chord\">F</span>listening in was mother, while her <span class=\"chord\">G</span>silicon daughter curled",
+        "seconds": 96.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And [C]daddy doesn't understand it, he always [Em]said she was good as gold",
+        "rendered": "And <span class=\"chord\">C</span>daddy doesn't understand it, he always <span class=\"chord\">Em</span>said she was good as gold",
+        "seconds": 102.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And he can [F]see no reasons, 'cause there are no reasons",
+        "rendered": "And he can <span class=\"chord\">F</span>see no reasons, 'cause there are no reasons",
+        "seconds": 108.0
+      },
+      {
+        "type": "lyric",
+        "raw": "What reasons do you need to be [G]shown?",
+        "rendered": "What reasons do you need to be <span class=\"chord\">G</span>shown?",
+        "seconds": 114.0
+      },
+      {
+        "type": "section",
+        "content": "💥 RITORNELLO",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "(Tell me [F]why) I don't like [G]Mondays",
+        "rendered": "(Tell me <span class=\"chord\">F</span>why) I don't like <span class=\"chord\">G</span>Mondays",
+        "seconds": 120.0
+      },
+      {
+        "type": "lyric",
+        "raw": "(Tell me [F]why) I don't like [G]Mondays",
+        "rendered": "(Tell me <span class=\"chord\">F</span>why) I don't like <span class=\"chord\">G</span>Mondays",
+        "seconds": 126.0
+      },
+      {
+        "type": "lyric",
+        "raw": "(Tell me [F]why) I don't like [G]Mondays",
+        "rendered": "(Tell me <span class=\"chord\">F</span>why) I don't like <span class=\"chord\">G</span>Mondays",
+        "seconds": 132.0
+      },
+      {
+        "type": "lyric",
+        "raw": "I wanna [F]shoo-oo-oo-[G]oo-oo-oot the whole day [C]down!",
+        "rendered": "I wanna <span class=\"chord\">F</span>shoo-oo-oo-<span class=\"chord\">G</span>oo-oo-oot the whole day <span class=\"chord\">C</span>down!",
+        "seconds": 138.0
+      },
+      {
+        "type": "section",
+        "content": "🚀 SPECIAL / BRIDGE (Pianoforte solo e intimo)",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "And all the [Am]playing's stopped in the playground now",
+        "rendered": "And all the <span class=\"chord\">Am</span>playing's stopped in the playground now",
+        "seconds": 144.0
+      },
+      {
+        "type": "lyric",
+        "raw": "She wants to [Em]play with her toys a while",
+        "rendered": "She wants to <span class=\"chord\">Em</span>play with her toys a while",
+        "seconds": 150.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And [F]school's out early and day comes late",
+        "rendered": "And <span class=\"chord\">F</span>school's out early and day comes late",
+        "seconds": 156.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And [C]they don't have any reason why",
+        "rendered": "And <span class=\"chord\">C</span>they don't have any reason why",
+        "seconds": 162.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And the [Am]captain crack and the cows get fat",
+        "rendered": "And the <span class=\"chord\">Am</span>captain crack and the cows get fat",
+        "seconds": 168.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And [Em]someone tell me why",
+        "rendered": "And <span class=\"chord\">Em</span>someone tell me why",
+        "seconds": 174.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And he can [F]see no reasons, 'cause there are no reasons",
+        "rendered": "And he can <span class=\"chord\">F</span>see no reasons, 'cause there are no reasons",
+        "seconds": 180.0
+      },
+      {
+        "type": "lyric",
+        "raw": "What reasons do you need to [G]die?",
+        "rendered": "What reasons do you need to <span class=\"chord\">G</span>die?",
+        "seconds": 186.0
+      },
+      {
+        "type": "section",
+        "content": "🎹 ASSOLO PIANOFORTE",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [C] | [Em] | [F] | [G] |`",
+        "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Em</span> | <span class=\"chord\">F</span> | <span class=\"chord\">G</span> |`",
+        "seconds": 192.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [C] | [Em] | [F] | [G] |`",
+        "rendered": "`| <span class=\"chord\">C</span> | <span class=\"chord\">Em</span> | <span class=\"chord\">F</span> | <span class=\"chord\">G</span> |`",
+        "seconds": 198.0
+      },
+      {
+        "type": "section",
+        "content": "🎤 STROFA 3",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "And the [C]silicon chip inside her head had [Em]switched to overload",
+        "rendered": "And the <span class=\"chord\">C</span>silicon chip inside her head had <span class=\"chord\">Em</span>switched to overload",
+        "seconds": 204.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And [F]nobody's gonna go to school today, she's [G]gonna make them stay at home",
+        "rendered": "And <span class=\"chord\">F</span>nobody's gonna go to school today, she's <span class=\"chord\">G</span>gonna make them stay at home",
+        "seconds": 210.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And [C]daddy doesn't understand it, he always [Em]said she was good as gold",
+        "rendered": "And <span class=\"chord\">C</span>daddy doesn't understand it, he always <span class=\"chord\">Em</span>said she was good as gold",
+        "seconds": 216.0
+      },
+      {
+        "type": "lyric",
+        "raw": "And he can [F]see no reasons, 'cause there are no reasons",
+        "rendered": "And he can <span class=\"chord\">F</span>see no reasons, 'cause there are no reasons",
+        "seconds": 222.0
+      },
+      {
+        "type": "lyric",
+        "raw": "What reason do you need to be [G]shown?",
+        "rendered": "What reason do you need to be <span class=\"chord\">G</span>shown?",
+        "seconds": 228.0
+      },
+      {
+        "type": "section",
+        "content": "💥 RITORNELLO & OUTRO DRAMMATICO",
+        "seconds": null
+      },
+      {
+        "type": "lyric",
+        "raw": "(Tell me [F]why) I don't like [G]Mondays",
+        "rendered": "(Tell me <span class=\"chord\">F</span>why) I don't like <span class=\"chord\">G</span>Mondays",
+        "seconds": 234.0
+      },
+      {
+        "type": "lyric",
+        "raw": "(Tell me [F]why) I don't like [G]Mondays",
+        "rendered": "(Tell me <span class=\"chord\">F</span>why) I don't like <span class=\"chord\">G</span>Mondays",
+        "seconds": 240.0
+      },
+      {
+        "type": "lyric",
+        "raw": "(Tell me [F]why) I don't like [G]Mondays",
+        "rendered": "(Tell me <span class=\"chord\">F</span>why) I don't like <span class=\"chord\">G</span>Mondays",
+        "seconds": 246.0
+      },
+      {
+        "type": "lyric",
+        "raw": "I wanna [F]shoo-oo-oo-[G]oo-oo-oot...",
+        "rendered": "I wanna <span class=\"chord\">F</span>shoo-oo-oo-<span class=\"chord\">G</span>oo-oo-oot...",
+        "seconds": 252.0
+      },
+      {
+        "type": "lyric",
+        "raw": "The whole day [Fm]down...",
+        "rendered": "The whole day <span class=\"chord\">Fm</span>down...",
+        "seconds": 258.0
+      },
+      {
+        "type": "lyric",
+        "raw": "With a [C]sigh...",
+        "rendered": "With a <span class=\"chord\">C</span>sigh...",
+        "seconds": 264.0
+      },
+      {
+        "type": "lyric",
+        "raw": "`| [Fm] | [C] |` 🛑",
+        "rendered": "`| <span class=\"chord\">Fm</span> | <span class=\"chord\">C</span> |` 🛑",
         "seconds": 270.0
       }
     ]
